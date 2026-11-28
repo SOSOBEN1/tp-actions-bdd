@@ -88,5 +88,5 @@ jobs:
         working-directory: php-app
 
       - name: Lancer les tests
-        run: vendor/bin/phpunit StudentsTest.php
+        run: vendor/bin/phpunit tests
         working-directory: php-app
